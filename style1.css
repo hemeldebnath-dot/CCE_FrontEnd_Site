@@ -1,0 +1,108 @@
+/*NAME: Hemel Debnath*/
+/*New York State Department of Transportation*/
+/*CSS file which holds stylization for our website*/
+*{
+    box-sizing: border-box; /*Ensures nothing extends beyond edges*/
+    /*font-family: 'Oswald', sans-serif;*/
+}
+body{
+    margin: 0; 
+    flex-direction: column;
+}
+/*Stylizing for the Page Header with the Navigation Links at the Top*/
+.page_header{
+    display: flex;
+    background-color: #2e67b8; /*Background Color of the Navigation Tab (At Top)*/
+    color: white;
+    text-align: left;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px; 
+    height: 0.5;
+    position: absolute;
+    width: 100%;
+    box-sizing: inherit; /*Adjustable Size*/
+    align-items: center;
+    margin-bottom: 2px;
+    justify-content: space-between;
+
+
+}
+
+#dot_logo_header{
+    flex-shrink: 0;
+    margin-right: 20px;
+}
+.page_header img{
+    transform: scale(0.7);
+    float: left;
+    gap: 0px;
+}
+.capitol_background{
+    position: static; /*Position of this Image will Stay Fixed, Take Up One Block of the Site*/
+    display: block;
+    padding-top: 73px;/*90 px padding (separates it from the site header*/
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: inherit;
+}
+
+.nav_buttons{
+    justify-content: space-evenly;
+    align-items: right;
+    justify-content: right;
+    cursor: pointer; 
+    font-family: 'Oswald', sans-serif;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    color: white; 
+    font-size: 20px;
+    font-weight: bold;
+    flex-direction: row; /*Flex the buttons all in direction of row (horizontally)*/
+    margin: 25px; /*Margin b/w 2 buttons (part of the same class)*/
+}
+
+/*Hover -> Another subclass/property where you can change how a button looks at hover time*/
+.nav_buttons:hover{
+    background-color: #20477e;
+    transition: transform 10ms ease-in;
+    transform: scale(1.1);
+    box-sizing: inherit;
+    overflow: hidden;
+
+}
+
+.capitol_background img{
+    object-fit: cover;
+    background-attachment: fixed; 
+    /*width: 110%;*/
+    transform: scaleY(0.8);
+    transform: 2%;
+    align-items: center;
+    justify-content: center;
+    box-sizing: inherit;
+    width: 100%;
+    
+}
+
+.landing_page{
+    width: 45%;
+    margin: 0 auto;
+    margin-top: 0;
+    transform: translateY(-119px); /*Moves the Text of the Header Up a Little Bit*/
+}
+.landing_page h2{
+    font-family: 'BBH Sans Bartle', sans-serif;
+    box-sizing: inherit;
+    font-size: 48px;
+}
+
+.landing_page p {
+    font-family: 'BBH Sans Bartle', sans-serif;
+    box-sizing: inherit;
+    font-size: 24px;
+    letter-spacing: 3px; /*Spaces out each letter around 3 px */
+    display: block;
+
+}

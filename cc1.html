@@ -1,0 +1,55 @@
+<!--NAME: Hemel Debnath-->
+<!--New York State Department of Transportation-->
+<!--Front End Interface to Submit Construction Cost Estimating Reports-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <!--Header (Stores the Fonts, Links to External CSS/Scripts, etc, and Title of the Site)-->
+        <link rel="stylesheet" href="style1.css">
+        <!--Allows use of Google Fonts API for many different fonts-->
+        <link rel="fonts.googleapis.com" rel="stylesheet">
+        <!--Link to the JavaScript for the website-->
+        <script src="script1.js"></script>
+        <!--Our Site Title-->
+        <title>CCE Report Submission Site</title>
+
+    </head>
+    <!--HTML Main Body Page-->
+    <body>
+        <!--1) Include Navigation Links (very similar to the Websites designed for other State Agencies)-->
+        <header class="page_header" id="cce_header">
+            <img src="../img/nys.png" alt="nys_logo"> <!--Image of the DOT Logo-->
+            <h1 id="dot_logo_header"><strong>Construction Cost <br>Estimating</strong></h1> <!--Heading to Accompany the Logoi-->
+            <!--Unordered List of all of the Navigation Tabs we have -->
+            <nav class="page_nav_links" id="cce_tabs">
+                <!--Listing of all the Links to Separate subpages for other reports-->
+                <ul>
+                    <button type="button" class="nav_buttons" name="home">Home</button>
+                    <button type="button" class="nav_buttons" name="letting_report">Letting Reports</button>
+                    <button type="button" class="nav_buttons" name="ve_report">Value Engineering Report</button>
+                    <button type="button" class="nav_buttons" name="vot_report">Value of Time</button>
+                    <button type="button" class="nav_buttons" name="dcl_report">D Contract Letting Report</button>
+                    <button type="button" class="nav_buttons" name="rde_report">RDE Meeting</button>
+                </ul>
+            </nav>
+
+        </header>
+
+        <!--Div to Contain Image of the NYS Capitol-->
+        <div class="capitol_background">
+            <img src="../img/capitol1.jpg" alt="Capitol_Image">
+        </div>
+
+        <article class="landing_page" id="cce_about_page">
+            <h2>Welcome to the CCE Front-End Site!</h2>
+            <p>Welcome to the Construction Cost Estimating (CCE) front-end interface.
+               This site is a work-in-progress which allows the Construction Cost Estimating
+               Unit to easily submit/send Reports done throughout the year.<br><br>
+
+               <strong>To submit a Report, Scroll Up and Click Any of the Above Tabs!</strong>
+            </p>
+            
+        </article>
+
+    </body>
+</html>
